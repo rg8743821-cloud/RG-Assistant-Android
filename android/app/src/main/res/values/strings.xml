@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RG Assistant</string>
+    <string name="wake_service_channel_name">Hey RG Wake Listening</string>
+    <string name="wake_service_channel_description">Local background listening status for the Hey RG voice trigger</string>
+    <string name="wake_service_notification_title">RG Assistant is listening locally</string>
+    <string name="wake_service_notification_text">Say &quot;Hey RG&quot; to place a call. Audio is never saved or uploaded.</string>
+    <string name="action_disable_wake">Turn Off</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "RG Assistant — Android Kotlin Project",
+  "description": "Native Kotlin Android voice-controlled calling assistant source project with ContactsContract matching, ACTION_CALL/ACTION_DIAL calling, offline speech/TTS, and one-click Android Studio ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
